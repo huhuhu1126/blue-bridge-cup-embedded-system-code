@@ -1,0 +1,53 @@
+# ===== Keil MDK 编译产物（本工程输出目录） =====
+MDK-ARM/test_ALL/
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+
+# ===== 通用编译产物目录（匹配任意层级） =====
+Objects/
+Listings/
+build/
+
+# ===== CMSIS 预编译库 / 示例 / 测试（第三方，非本项目代码） =====
+Drivers/CMSIS/DSP/Lib/
+Drivers/CMSIS/DSP/Examples/
+Drivers/CMSIS/DSP/DSP_Lib_TestSuite/
+Drivers/CMSIS/NN/Examples/
+Drivers/CMSIS/NN/NN_Lib_Tests/
+
+# 预编译库兜底（二进制）
+*.lib
+*.a
+
+# ===== Keil 每台电脑/每用户界面状态（自动生成） =====
+*.uvguix.*
+*.uvoptx.bak
+*.bak
+
+# ===== 编辑器本地配置 =====
+.vscode/launch.json
+
+# ===== Keil 编译中间文件 =====
+*.o
+*.crf
+*.d
+*.axf
+*.lst
+*.lnp
+*.dep
+*.iex
+*.htm
+*.sct
+*.map
+*.obj
+*.plg
+*.rpt
+*.tmp
+*.__i
+*.tra
+*.ddk
+*.edk
+*.mpf
+*.mpj
+*.omf
+JLinkLog.txt
